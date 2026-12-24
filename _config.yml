@@ -1,0 +1,6 @@
+# GitHub Pages (Jekyll) settings for the Ruck Stars website. See README.md.
+title: Ruck Stars
+description: A pixel-art rugby game for iPhone.
+theme: minima
+exclude:
+  - README.md

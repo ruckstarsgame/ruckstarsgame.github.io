@@ -1,0 +1,2 @@
+# Authorised sellers of Ruck Stars's ad inventory (IAB app-ads.txt). Publisher ID from AdMob > Settings > Account information.
+google.com, pub-1762036807660560, DIRECT, f08c47fec0942fa0
