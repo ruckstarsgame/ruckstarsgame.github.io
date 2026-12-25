@@ -21,8 +21,8 @@ Use **Settings > Report an Ad** in the game, or email ruckstarsgame@gmail.com wi
 you saw it.
 
 **How do I change my ad privacy choices?**
-- Tracking: iOS **Settings > Privacy & Security > Tracking**.
-- EU, EEA, UK and Switzerland, and US states with privacy laws: **Settings > Privacy Options** in the game.
+- The game never asks to track you, and its ads aren't personalised.
+- UK, EEA and Switzerland, and US states with privacy laws: **Settings > Privacy Options** in the game.
 
 **How do I delete my data?**
 Everything the game saves (careers, settings, kits) stays on your phone. Deleting the game deletes it. We hold no data
