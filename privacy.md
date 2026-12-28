@@ -5,20 +5,32 @@ permalink: /privacy/
 
 # Ruck Stars Privacy Policy
 
-**Effective date:** December 24, 2026
+**Effective date:** December 28, 2026
 
 Ruck Stars ("the game") is made by Colin Baroudi ("we", "us"). Contact: ruckstarsgame@gmail.com.
 
 ## The short version
 - The game has no accounts, no sign-in and no chat. We don't run any servers, and we never see your saves.
+- Your saves are on your device and, if you use iCloud, backed up to **your own iCloud**. We can't see that backup.
 - The free version shows ads from **Google AdMob**. The ads are **non-personalised for everyone**: the game never asks to
   track you and never reads your advertising identifier. Google may still collect some device and usage data to show,
   limit and measure ads and to prevent fraud.
 - If you buy **Remove Ads**, Apple handles the payment. We never receive your payment details.
 
 ## Information stored on your device
-Your careers, settings, club kits and whether you bought Remove Ads are saved **only on your device**. We can't access
-them. Deleting the game deletes them.
+Your careers, awards, settings, club kits and whether you bought Remove Ads are saved on your device. We can't access
+them. Deleting the game deletes them from your device.
+
+## Backup in your iCloud
+If your device is signed in to iCloud, the game also keeps a copy of your careers, awards, club choice, kits and home
+grounds in **your own iCloud account**, so your progress can come back if you delete the game or change iPhone. Apple stores this
+copy under [Apple's privacy policy](https://www.apple.com/legal/privacy/). We can't see it, and it is never used for ads.
+- **To delete a career's backup:** delete the career in the game (**Season**, then the **X** next to it) while you're
+  online.
+- **To stop the backup or delete all of it:** use your device's iCloud settings. Deleting the game does not delete the
+  backup.
+- A backup can fail or be out of date, for example when you're offline or iCloud is turned off, so we can't promise that
+  progress will always come back.
 
 ## Advertising (Google AdMob)
 If you haven't bought Remove Ads, the game shows ads from Google AdMob. Rewarded ads are optional ads you choose to watch
@@ -67,7 +79,7 @@ We don't sell your personal information or share it with anyone, except as descr
 Google AdMob, Google's own measurement partners, and Apple for purchases.
 
 ## Retention
-We keep no personal data. Google keeps advertising data according to its own policies.
+We keep no personal data. The backup in your iCloud stays until you delete it. Google keeps advertising data according to its own policies.
 
 ## Your rights
 Depending on where you live, you may have rights to access, correct, delete or object to the processing of your personal

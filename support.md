@@ -25,8 +25,11 @@ you saw it.
 - UK, EEA and Switzerland, and US states with privacy laws: **Settings > Privacy Options** in the game.
 
 **How do I delete my data?**
-Everything the game saves (careers, settings, kits) stays on your phone. Deleting the game deletes it. We hold no data
-about you. For data Google keeps for ads, see the [Privacy Policy](../privacy/).
+Deleting the game deletes what it saved on your phone. If you use iCloud, a backup of your careers, awards and kits stays in
+your own iCloud: delete a career in the game to delete its backup, or remove the game's data in your device's iCloud
+settings. We hold no data about you. For data Google keeps for ads, see the [Privacy Policy](../privacy/).
 
-**Can I move my career to another phone?**
-Not yet: saves stay on the device where you play.
+**Do I keep my careers if I delete the game or get a new iPhone?**
+Yes, if the iPhone is signed in to iCloud: open **Season** in the game and look for "Saves back up to iCloud". After you
+install the game again with the same Apple Account, open it while online and give it a minute. Remove Ads comes back with
+**Settings > Restore Purchases**.
