@@ -16,6 +16,10 @@ Open **Settings > Restore Purchases** in the game, signed in with the same Apple
 Ask to Buy is on for your account. Once the family organiser approves it, the ads turn off by themselves the next time
 the game is open.
 
+**Are the players real?**
+Ruck Stars is a work of fiction. Its clubs, leagues and regular players are invented, and any resemblance to real people
+or clubs is coincidental. A few special unlockable characters are inspired by real people.
+
 **How do I report an inappropriate ad?**
 Use **Settings > Report an Ad** in the game, or email ruckstarsgame@gmail.com with a description or a screenshot of the ad and the time
 you saw it.

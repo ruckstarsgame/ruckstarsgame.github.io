@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Ruck Stars Privacy Policy
 
-**Effective date:** December 28, 2026
+**Effective date:** December 29, 2026
 
 Ruck Stars ("the game") is made by Colin Baroudi ("we", "us"). Contact: ruckstarsgame@gmail.com.
 
@@ -51,6 +51,10 @@ Google's privacy policy: [https://policies.google.com/privacy](https://policies.
 - **US states with privacy laws** (such as California): you can opt out of the "sale" or "sharing" of personal
   information for targeted advertising with **Settings > Privacy Options**.
 - **Remove Ads** turns off all ads except rewarded ads you choose to watch.
+
+## Fictional clubs and players
+Ruck Stars is a work of fiction. Its clubs, leagues and regular players are invented, and any resemblance to real people
+or clubs is coincidental. A few special unlockable characters are inspired by real people.
 
 ## Children and teenagers
 The game is for a general audience and is not directed at children. Where the law requires it, the game asks Apple for
